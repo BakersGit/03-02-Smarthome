@@ -7,8 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		5D71BF052C85CA7900BF65CC /* TextfField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D71BF042C85CA7900BF65CC /* TextfField.swift */; };
-		5D71BF072C85CAE600BF65CC /* Display.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D71BF062C85CAE600BF65CC /* Display.swift */; };
+		5D2B3F582C871A4000EA52AA /* DeviceType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D2B3F572C871A4000EA52AA /* DeviceType.swift */; };
+		5D2B3F5A2C871ACB00EA52AA /* SmartDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D2B3F592C871ACB00EA52AA /* SmartDevice.swift */; };
 		5D71BF092C85CD9100BF65CC /* SmartHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D71BF082C85CD9100BF65CC /* SmartHomeView.swift */; };
 		5D71BF0B2C85DACD00BF65CC /* RoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D71BF0A2C85DACD00BF65CC /* RoomView.swift */; };
 		CE75F13D2C81D157001AD0A3 /* SmartHomeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE75F13C2C81D157001AD0A3 /* SmartHomeApp.swift */; };
@@ -17,8 +17,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		5D71BF042C85CA7900BF65CC /* TextfField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextfField.swift; sourceTree = "<group>"; };
-		5D71BF062C85CAE600BF65CC /* Display.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Display.swift; sourceTree = "<group>"; };
+		5D2B3F572C871A4000EA52AA /* DeviceType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceType.swift; sourceTree = "<group>"; };
+		5D2B3F592C871ACB00EA52AA /* SmartDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartDevice.swift; sourceTree = "<group>"; };
 		5D71BF082C85CD9100BF65CC /* SmartHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartHomeView.swift; sourceTree = "<group>"; };
 		5D71BF0A2C85DACD00BF65CC /* RoomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomView.swift; sourceTree = "<group>"; };
 		CE75F1392C81D157001AD0A3 /* SmartHome.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmartHome.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -38,6 +38,25 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		5D2B3F552C8719F500EA52AA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5D71BF082C85CD9100BF65CC /* SmartHomeView.swift */,
+				5D71BF0A2C85DACD00BF65CC /* RoomView.swift */,
+				5D2B3F562C871A1C00EA52AA /* Models */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5D2B3F562C871A1C00EA52AA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				5D2B3F572C871A4000EA52AA /* DeviceType.swift */,
+				5D2B3F592C871ACB00EA52AA /* SmartDevice.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
 		CE75F1302C81D157001AD0A3 = {
 			isa = PBXGroup;
 			children = (
@@ -58,12 +77,9 @@
 			isa = PBXGroup;
 			children = (
 				CE75F13C2C81D157001AD0A3 /* SmartHomeApp.swift */,
-				5D71BF082C85CD9100BF65CC /* SmartHomeView.swift */,
-				5D71BF0A2C85DACD00BF65CC /* RoomView.swift */,
+				5D2B3F552C8719F500EA52AA /* Views */,
 				CE75F1402C81D158001AD0A3 /* Assets.xcassets */,
 				CE75F1422C81D158001AD0A3 /* Preview Content */,
-				5D71BF042C85CA7900BF65CC /* TextfField.swift */,
-				5D71BF062C85CAE600BF65CC /* Display.swift */,
 			);
 			path = SmartHome;
 			sourceTree = "<group>";
@@ -146,10 +162,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5D71BF052C85CA7900BF65CC /* TextfField.swift in Sources */,
+				5D2B3F5A2C871ACB00EA52AA /* SmartDevice.swift in Sources */,
 				5D71BF092C85CD9100BF65CC /* SmartHomeView.swift in Sources */,
+				5D2B3F582C871A4000EA52AA /* DeviceType.swift in Sources */,
 				5D71BF0B2C85DACD00BF65CC /* RoomView.swift in Sources */,
-				5D71BF072C85CAE600BF65CC /* Display.swift in Sources */,
 				CE75F13D2C81D157001AD0A3 /* SmartHomeApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
