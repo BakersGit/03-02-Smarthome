@@ -1,10 +1,17 @@
 import SwiftUI
 
 struct SmartHomeView: View {
+    
     @State var input: String = ""
     @State var textoutput: String = ""
     @State var roomViewActive = false
+    @State var devices: [SmartDevice] = [
+    SmartDevice(name: "Wohnzimmerlicht", type: .light),
+    SmartDevice(name: "Heizung", type: .thermostat),
+    SmartDevice(name: "Haustür", type: .lock)]
+    
     var body: some View {
+        
         VStack{
             HStack{
                 Spacer()
@@ -21,12 +28,24 @@ struct SmartHomeView: View {
                         .cornerRadius(10)
                         .border(.black, width: 1)
                         .cornerRadius(5)
-                        .padding(4)
-                    
+                        .padding(2)
                 })
             }
             Text(textoutput)
             Spacer()
+            List {
+                ForEach($devices, id: \.self) { $device in
+                    HStack {
+                        Text(device.name)
+                        Spacer()
+                        Text(device.type.rawValue)
+                            .foregroundColor(.black)
+                    }
+                    .padding(.vertical, 10)
+                    .padding(.horizontal, 10)
+                }
+                
+            }
             if roomViewActive{
                 RoomView(active: $roomViewActive)
                     .frame(width: 330, height: 420)

@@ -1,7 +1,7 @@
 import Foundation
 
-enum DeviceType {
-    case light
-    case thermostat
-    case lock
+enum DeviceType: String {
+    case light = "Licht"
+    case thermostat = "Heizung"
+    case lock = "Schloss"
 }

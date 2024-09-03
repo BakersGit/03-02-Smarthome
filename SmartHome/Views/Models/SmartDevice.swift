@@ -1,6 +1,6 @@
 import Foundation
 
-struct SmartDevice: Identifiable{
+struct SmartDevice: Identifiable, Hashable {
     var id = UUID()
     var name: String
     var type: DeviceType
