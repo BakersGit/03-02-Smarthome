@@ -12,7 +12,7 @@ struct RoomView: View {
                 {Image(systemName: "arrow.down.app")
                     .resizable()
                     .frame(width: 20, height: 20)
-                    .foregroundColor(.black)
+                    .foregroundColor(.white)
                     .padding()
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topTrailing)

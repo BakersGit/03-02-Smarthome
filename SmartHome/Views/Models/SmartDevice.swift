@@ -1,6 +1,6 @@
 import Foundation
 
-struct SmartDevice: Identifiable, Hashable {
+struct SmartDevice: Identifiable {
     var id = UUID()
     var name: String
     var type: DeviceType
@@ -8,3 +8,4 @@ struct SmartDevice: Identifiable, Hashable {
     var temperature: Double = 20.00
     var isLocked: Bool = true
 }
+
