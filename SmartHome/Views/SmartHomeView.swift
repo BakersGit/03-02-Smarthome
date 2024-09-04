@@ -35,7 +35,7 @@ struct SmartHomeView: View {
             }
             .padding(.bottom, 10)
             Button(action: {
-                let newDevice = SmartDevice(name: input, type: .light)
+                let newDevice = SmartDevice(name: input, type: selectedDeviceType)
                 devices.append(newDevice)
                 input = ""
             }, label: {
