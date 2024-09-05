@@ -11,29 +11,37 @@ struct SmartHomeView: View {
     SmartDevice(name: "Heizung", type: .thermostat),
     SmartDevice(name: "Haustür", type: .lock)]
 
-    
     var body: some View {
         
         VStack{
+// Textfeld
             HStack{
-                Spacer()
                 TextField("Gerät hinzufügen...", text: $input)
-                    .frame(maxWidth: .infinity)
+                    .frame(width: 215, height: 25)
                     .padding(10)
                     .background(Color.white)
                     .cornerRadius(15)
                     .overlay(RoundedRectangle(cornerRadius: 10)
                     .stroke(Color.black, lineWidth: 2))
 
-                Picker("", selection: $selectedDeviceType) {
+// Gerätetyp Picker
+                Picker("Gerätetyp", selection: $selectedDeviceType) {
                     ForEach(DeviceType.allCases) { device in
-                        Text(device.rawValue).tag(device)
+                            Text(device.rawValue).tag(device)
+                        
                     }
                 }
+                .frame(height: 42)
                 .pickerStyle(MenuPickerStyle())
                 .padding(.horizontal,3)
+                .background(Color.white)
+                .cornerRadius(10)
+                .overlay(RoundedRectangle(cornerRadius: 10).stroke(Color.black, lineWidth: 2))
+        
             }
+            
             .padding(.bottom, 10)
+// Hinzufügen Button
             Button(action: {
                 let newDevice = SmartDevice(name: input, type: selectedDeviceType)
                 devices.append(newDevice)
@@ -41,7 +49,7 @@ struct SmartHomeView: View {
             }, label: {
                     Text("hinzufügen")
                     .frame(width: 345, height: 45)
-                    .background(Color(red: 0.3, green: 0.7, blue: 0.9))
+                    .background(Color.mint)
                     .foregroundColor(.black)
                     .cornerRadius(13)
                     .overlay(RoundedRectangle(cornerRadius: 10)
@@ -50,6 +58,7 @@ struct SmartHomeView: View {
             })
             Text(textoutput)
             Spacer()
+// Geräte-Liste
             List {
                 ForEach($devices) { $device in
                     HStack {
@@ -58,9 +67,10 @@ struct SmartHomeView: View {
                         Text(device.type.rawValue)
                             .foregroundColor(.black)
                         Spacer()
+// Geräte-Toggle
                         Toggle("", isOn: $device.isOn)
                             .labelsHidden()
-                            .tint(.blue)
+                            .tint(.mint)
                     }
                     .padding(.vertical, 10)
                     .padding(.horizontal, 10)
@@ -70,18 +80,22 @@ struct SmartHomeView: View {
             .cornerRadius(15)
             .overlay(RoundedRectangle(cornerRadius: 15)
             .stroke(Color.black, lineWidth: 2))
-
-            if roomViewActive{
-                RoomView(active: $roomViewActive)
-                    .frame(width: 330, height: 420)
+// RoomView-Ansicht
+            if roomViewActive {
+                RoomView(devices: devices, active: $roomViewActive)
+                    .frame(width: 350, height: 420)
+                    .cornerRadius(15)
+                    .overlay(RoundedRectangle(cornerRadius: 15).stroke(Color.black, lineWidth: 2))
                     .padding()
-                    .border(Color.black)
             }
+// RoomView-Toggle
             Toggle("Room Showcase", isOn: $roomViewActive)
-                .tint(.blue)
+                .tint(.mint)
+                .padding(.horizontal, 10)
+
             }
         .padding(.horizontal, 20)
-        .background(LinearGradient(gradient: Gradient(colors: [Color(.systemGray5), Color(.systemGray4), Color(red: 0.1, green: 0.6, blue: 0.9)]), startPoint: .top, endPoint: .bottom))
+        .background(LinearGradient(gradient: Gradient(colors: [Color(.systemMint), Color(.systemGray4), Color(.systemGray5)]),startPoint: .top,endPoint: .bottom))
 
     }
 }
@@ -89,4 +103,3 @@ struct SmartHomeView: View {
 #Preview {
     SmartHomeView()
 }
-
