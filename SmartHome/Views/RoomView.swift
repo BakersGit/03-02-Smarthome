@@ -38,12 +38,15 @@ struct RoomView: View {
                 ForEach(devices) { device in
                     if device.type == .thermostat {
                         VStack {
+                            Gauge(value: device.temperature, in: 10...30) {
                             Image(systemName: "thermometer.sun")
-                                .imageScale(.large)
-                                .foregroundStyle(.orange)
+                            } currentValueLabel: {
+                                Text("\(device.temperature, specifier: "%.1f")°C")
+                            }
+                            .gaugeStyle(AccessoryCircularGaugeStyle())
+                            .tint(Gradient(colors: [Color.blue, Color.red]))
                             Text(device.name)
                                 .font(.subheadline)
-                            Text(String(format: "%.1f°C", device.temperature))
                         }
                         .padding()
                     }
