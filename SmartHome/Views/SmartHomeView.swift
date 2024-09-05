@@ -61,29 +61,32 @@ struct SmartHomeView: View {
 // Geräte-Liste
             List {
                 ForEach($devices) { $device in
-                    HStack {
-                        Text(device.name)
-                        Spacer()
-                        Text(device.type.rawValue)
-                            .foregroundColor(.black)
-                        Spacer()
-// Geräte-Toggle
-                        Toggle("", isOn: $device.isOn)
-                            .labelsHidden()
-                            .tint(.mint)
+                    SmartDeviceView(device: $device)
+                }
+            }
+ /*                       Spacer()
+// Remove-Button
+                        Button(action: {
+                            removeDevice(device)
+                        }) {
+                            Image(systemName: "xmark.bin")
+                                .padding()
+                                .foregroundColor(.red)
+                        }
                     }
                     .padding(.vertical, 10)
                     .padding(.horizontal, 10)
                     .cornerRadius(15)
                 }
             }
+  */
             .cornerRadius(15)
             .overlay(RoundedRectangle(cornerRadius: 15)
             .stroke(Color.black, lineWidth: 2))
 // RoomView-Ansicht
             if roomViewActive {
                 RoomView(devices: devices, active: $roomViewActive)
-                    .frame(width: 350, height: 420)
+                    .frame(width: 350, height: 330)
                     .cornerRadius(15)
                     .overlay(RoundedRectangle(cornerRadius: 15).stroke(Color.black, lineWidth: 2))
                     .padding()
@@ -98,6 +101,10 @@ struct SmartHomeView: View {
         .background(LinearGradient(gradient: Gradient(colors: [Color(.systemMint), Color(.systemGray4), Color(.systemGray5)]),startPoint: .top,endPoint: .bottom))
 
     }
+// Remove-Func
+func removeDevice(_ device: SmartDevice) {
+           devices.removeAll { $0.id == device.id }
+       }
 }
 
 #Preview {

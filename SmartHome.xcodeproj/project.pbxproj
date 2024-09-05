@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		5D2B3F582C871A4000EA52AA /* DeviceType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D2B3F572C871A4000EA52AA /* DeviceType.swift */; };
 		5D2B3F5A2C871ACB00EA52AA /* SmartDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D2B3F592C871ACB00EA52AA /* SmartDevice.swift */; };
+		5D40A6EC2C89DEAA002855FB /* SmartDeviceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D40A6EB2C89DEAA002855FB /* SmartDeviceView.swift */; };
 		5D71BF092C85CD9100BF65CC /* SmartHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D71BF082C85CD9100BF65CC /* SmartHomeView.swift */; };
 		5D71BF0B2C85DACD00BF65CC /* RoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D71BF0A2C85DACD00BF65CC /* RoomView.swift */; };
 		CE75F13D2C81D157001AD0A3 /* SmartHomeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE75F13C2C81D157001AD0A3 /* SmartHomeApp.swift */; };
@@ -19,6 +20,7 @@
 /* Begin PBXFileReference section */
 		5D2B3F572C871A4000EA52AA /* DeviceType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceType.swift; sourceTree = "<group>"; };
 		5D2B3F592C871ACB00EA52AA /* SmartDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartDevice.swift; sourceTree = "<group>"; };
+		5D40A6EB2C89DEAA002855FB /* SmartDeviceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartDeviceView.swift; sourceTree = "<group>"; };
 		5D71BF082C85CD9100BF65CC /* SmartHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartHomeView.swift; sourceTree = "<group>"; };
 		5D71BF0A2C85DACD00BF65CC /* RoomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomView.swift; sourceTree = "<group>"; };
 		CE75F1392C81D157001AD0A3 /* SmartHome.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmartHome.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -43,6 +45,7 @@
 			children = (
 				5D71BF082C85CD9100BF65CC /* SmartHomeView.swift */,
 				5D71BF0A2C85DACD00BF65CC /* RoomView.swift */,
+				5D40A6EB2C89DEAA002855FB /* SmartDeviceView.swift */,
 				5D2B3F562C871A1C00EA52AA /* Models */,
 			);
 			path = Views;
@@ -164,6 +167,7 @@
 			files = (
 				5D2B3F5A2C871ACB00EA52AA /* SmartDevice.swift in Sources */,
 				5D71BF092C85CD9100BF65CC /* SmartHomeView.swift in Sources */,
+				5D40A6EC2C89DEAA002855FB /* SmartDeviceView.swift in Sources */,
 				5D2B3F582C871A4000EA52AA /* DeviceType.swift in Sources */,
 				5D71BF0B2C85DACD00BF65CC /* RoomView.swift in Sources */,
 				CE75F13D2C81D157001AD0A3 /* SmartHomeApp.swift in Sources */,

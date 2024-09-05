@@ -43,7 +43,7 @@ struct RoomView: View {
                                 .foregroundStyle(.orange)
                             Text(device.name)
                                 .font(.subheadline)
-                            Text("\(device.temperature)°C")
+                            Text(String(format: "%.1f°C", device.temperature))
                         }
                         .padding()
                     }
