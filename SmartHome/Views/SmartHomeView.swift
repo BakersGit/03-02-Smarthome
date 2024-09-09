@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct SmartHomeView: View {
-    
+
     @State var input: String = ""
     @State var textoutput: String = ""
     @State var roomViewActive = false
@@ -28,7 +28,6 @@ struct SmartHomeView: View {
                 Picker("Gerätetyp", selection: $selectedDeviceType) {
                     ForEach(DeviceType.allCases) { device in
                             Text(device.rawValue).tag(device)
-                        
                     }
                 }
                 .frame(height: 42)
@@ -49,7 +48,7 @@ struct SmartHomeView: View {
             }, label: {
                     Text("hinzufügen")
                     .frame(width: 345, height: 45)
-                    .background(Color.mint)
+                    .background(Color.white)
                     .foregroundColor(.black)
                     .cornerRadius(13)
                     .overlay(RoundedRectangle(cornerRadius: 10)
@@ -64,22 +63,7 @@ struct SmartHomeView: View {
                     SmartDeviceView(device: $device)
                 }
             }
- /*                       Spacer()
-// Remove-Button
-                        Button(action: {
-                            removeDevice(device)
-                        }) {
-                            Image(systemName: "xmark.bin")
-                                .padding()
-                                .foregroundColor(.red)
-                        }
-                    }
-                    .padding(.vertical, 10)
-                    .padding(.horizontal, 10)
-                    .cornerRadius(15)
-                }
-            }
-  */
+
             .cornerRadius(15)
             .overlay(RoundedRectangle(cornerRadius: 15)
             .stroke(Color.black, lineWidth: 2))
@@ -110,3 +94,20 @@ func removeDevice(_ device: SmartDevice) {
 #Preview {
     SmartHomeView()
 }
+
+/*                       Spacer()
+// Remove-Button
+                       Button(action: {
+                           removeDevice(device)
+                       }) {
+                           Image(systemName: "xmark.bin")
+                               .padding()
+                               .foregroundColor(.red)
+                       }
+                   }
+                   .padding(.vertical, 10)
+                   .padding(.horizontal, 10)
+                   .cornerRadius(15)
+               }
+           }
+ */

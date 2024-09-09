@@ -60,7 +60,7 @@ struct RoomView: View {
                         VStack {
                             Image(systemName: "lock.shield.fill")
                                 .imageScale(.large)
-                                .foregroundStyle(device.isLocked ? .green : .red)
+                                .foregroundStyle(device.isLocked ? .red : .green)
                             Text(device.name)
                                 .font(.subheadline)
                         }

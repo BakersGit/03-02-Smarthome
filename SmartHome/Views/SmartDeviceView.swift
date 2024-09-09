@@ -7,16 +7,16 @@ struct SmartDeviceView: View {
     var body: some View {
         HStack{
             HStack {
-                // Icnon
+// Icnon
                 Image(systemName: device.icon)
                     .resizable()
                     .frame(width: 24, height: 24)
                     .foregroundColor(.mint)
-                // Name
+// Name
                 VStack(alignment: .leading) {
                     Text(device.name)
                         .font(.headline)
-                    // Types
+// Types
                     Text(device.type.rawValue)
                         .font(.subheadline)
                         .foregroundColor(.gray)
